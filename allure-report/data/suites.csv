@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","32626","Handling Calender1","chromium","2026-09-28","passed","2026-09-28","","Calendra.spec.ts","",""
+"","35766","Calender date selection","chromium","2026-09-28","passed","2026-09-28","","Calendra.spec.ts","",""
+"","33622","Basic Test","chromium","2026-09-28","broken","2026-09-28","","july15.spec.ts","",""
+"","31221","Second way calender","chromium","2026-09-28","passed","2026-09-28","","Calendra.spec.ts","",""

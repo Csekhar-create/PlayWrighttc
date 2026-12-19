@@ -1,0 +1,231 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Countlinks.spec.ts >> Counting no of link
+- Location: tests\Countlinks.spec.ts:3:5
+
+# Error details
+
+```
+Tearing down "context" exceeded the test timeout of 30000ms.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "WhatsApp's homepage" [ref=e8] [cursor=pointer]:
+          - /url: https://www.whatsapp.com/
+          - img "WhatsApp.com" [ref=e10]
+        - generic [ref=e16]:
+          - button "Features" [ref=e19] [cursor=pointer]
+          - link "Privacy feature on WhatsApp" [ref=e26] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/privacy
+            - text: Privacy
+          - link "Blog on WhatsApp" [ref=e27] [cursor=pointer]:
+            - /url: https://blog.whatsapp.com/
+            - text: Blog
+          - link "Available apps on WhatsApp" [ref=e28] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/download
+            - text: Apps
+          - link "WhatsApp Help Center" [ref=e29] [cursor=pointer]:
+            - /url: https://faq.whatsapp.com/
+            - generic [ref=e30]: Help Center
+          - link "Business feature on WhatsApp" [ref=e34] [cursor=pointer]:
+            - /url: https://whatsappbusiness.com/
+            - generic [ref=e35]: For Business
+        - generic [ref=e40]:
+          - link "Log in to the WhatsApp app" [ref=e43] [cursor=pointer]:
+            - /url: https://web.whatsapp.com/
+            - generic [ref=e44]: Log In
+          - link "Download the WhatsApp app" [ref=e50] [cursor=pointer]:
+            - /url: https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+            - generic [ref=e51]: Download
+    - generic [ref=e57]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - img "woman in the city stopping to look at the messages on her phone" [ref=e63]
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - heading "Message privately" [level=1] [ref=e69]
+              - paragraph [ref=e72]: Simple, reliable, private messaging and calling for free*, available all over the world.
+              - link "Get WhatsApp from Microsoft" [ref=e77] [cursor=pointer]:
+                - /url: https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+                - generic [ref=e78]: Download
+            - generic [ref=e85]:
+              - img "example of whatsapp event with multiple attendees going to French Class" [ref=e90]
+              - img "example of text bubble on whatsapp reading still on for studying" [ref=e95]
+              - img "thumbs up, heart, glasses emoji reaction to a message on whatsapp" [ref=e100]
+              - img "secure text on whatsapp platform reading ready when you are" [ref=e105]
+        - paragraph [ref=e111]: "* Data charges may apply. Contact your provider for details."
+      - generic [ref=e115]:
+        - img "screenshot of whatsapp incoming video call on web" [ref=e120]
+        - generic [ref=e123]:
+          - heading "New! Call on WhatsApp Web" [level=2] [ref=e126]
+          - paragraph [ref=e129]: Now you can make and receive video or voice calls — one-on-one or in groups — right from your browser.
+          - link "Learn about voice and video calls" [ref=e130] [cursor=pointer]:
+            - /url: https://web.whatsapp.com/
+            - generic [ref=e131]: Try it
+      - img "bubbles of text saying hello in different languages with individual users icons" [ref=e142]
+      - heading "With private messaging and calling, you can be yourself, speak freely and feel close to the most important people in your life no matter where they are." [level=2] [ref=e151]
+      - img "bubbles of text saying hello in different languages with individual users icons" [ref=e158]
+      - generic [ref=e161]:
+        - generic [ref=e164]:
+          - heading "Never miss a moment with voice and video calls" [level=2] [ref=e167]
+          - paragraph [ref=e170]: From a group call to classmates to a quick call with mom, feel like you’re in the same room with voice and video calls.
+          - link "Learn about voice and video calls" [ref=e171] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/calling
+            - generic [ref=e172]: Learn more
+        - img "screenshot of end to end encrypted video call of user connecting with their family through video" [ref=e180]
+      - generic [ref=e185]:
+        - img "Windows native version of WhatsApp highlighting video chats and various messaging capabilities" [ref=e188]
+        - generic [ref=e189]:
+          - heading "Get WhatsApp for Windows" [level=2] [ref=e192]
+          - paragraph [ref=e195]: Chat and call on a larger screen with the desktop app.
+          - link "Get WhatsApp from Microsoft" [ref=e196] [cursor=pointer]:
+            - /url: https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+            - generic [ref=e197]: Download Windows app
+      - generic [ref=e208]:
+        - img "screenshot of end to end encrypted video call of user connecting with their family through video" [ref=e213]
+        - generic [ref=e216]:
+          - heading "Speak freely" [level=2] [ref=e219]: Speakfreely
+          - paragraph [ref=e222]: With end-to-end encryption on WhatsApp, your personal messages and calls are secured with a lock. Only you and the person you're talking to can read or listen to them, and no one else, not even WhatsApp
+          - link "Learn about end-to-end encryption" [ref=e223] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/privacy
+            - generic [ref=e224]: Learn more
+      - generic [ref=e234]:
+        - generic [ref=e237]:
+          - heading "Keep in touch with your groups" [level=2] [ref=e240]: Keep in touchwith your groups
+          - paragraph [ref=e243]: Whether it's planning an outing with friends or simply staying on top of your family chats, group conversations should feel effortless.
+          - link "Learn about communities" [ref=e244] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/community
+            - generic [ref=e245]: Learn more
+        - generic [ref=e252]:
+          - img "screenshot of whatsapp feature group conversation including photo and message exchange" [ref=e257]
+          - img "screenshot of whatsapp group customized to be called best friend group" [ref=e259]
+      - generic [ref=e266]:
+        - generic [ref=e270]:
+          - img "whatsapp feature showing users status using happy face and heart sticker with location tagged as pebble beach" [ref=e276]
+          - img "whatsapp user profile image of happy lady laughing" [ref=e278]
+        - generic [ref=e281]:
+          - heading "Say what you feel" [level=2] [ref=e284]: Say whatyou feel
+          - paragraph [ref=e287]: Express yourself without words. Use stickers and GIFs or share everyday moments on Status. Record a voice message for a quick hello or a longer story.
+          - link "Learn about messaging" [ref=e288] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/messaging
+            - generic [ref=e289]: Learn more
+      - generic [ref=e299]:
+        - generic [ref=e302]:
+          - heading "Transform your business" [level=2] [ref=e305]: Transformyour business
+          - paragraph [ref=e308]: WhatsApp Business helps you reach your customers globally to deliver compelling experiences at scale. Showcase your products and services, increase sales, and build relationships all with WhatsApp.
+          - link "Learn about whatsapp business" [ref=e309] [cursor=pointer]:
+            - /url: https://whatsappbusiness.com/
+            - generic [ref=e310]: Learn more
+        - img "screenshot of whatsapp business showing an online grocery store with products for sale" [ref=e318]
+  - contentinfo [ref=e328]:
+    - generic [ref=e330]:
+      - generic [ref=e331]:
+        - link "WhatsApp's homepage" [ref=e332] [cursor=pointer]:
+          - /url: https://www.whatsapp.com/
+          - img "WhatsApp Main Logo" [ref=e334]
+        - link "Get WhatsApp from Microsoft" [ref=e337] [cursor=pointer]:
+          - /url: https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+          - generic [ref=e338]: Download
+      - generic [ref=e343]:
+        - heading "What we do" [level=4] [ref=e346]
+        - list [ref=e347]:
+          - listitem [ref=e348]:
+            - link "Features" [ref=e349] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/calling
+          - listitem [ref=e352]:
+            - link "WhatsApp Blogs for our latest announcements" [ref=e353] [cursor=pointer]:
+              - /url: https://blog.whatsapp.com/
+              - generic [ref=e354]: Blog
+          - listitem [ref=e356]:
+            - link "WhatsApp's security features" [ref=e357] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/security
+              - generic [ref=e358]: Security
+          - listitem [ref=e360]:
+            - link "For Business" [ref=e361] [cursor=pointer]:
+              - /url: https://whatsappbusiness.com/
+      - generic [ref=e364]:
+        - heading "Who we are" [level=4] [ref=e367]
+        - list [ref=e368]:
+          - listitem [ref=e369]:
+            - link "WhatsApp's mission statement" [ref=e370] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/about
+              - generic [ref=e371]: About us
+          - listitem [ref=e373]:
+            - link "Careers" [ref=e374] [cursor=pointer]:
+              - /url: https://www.metacareers.com/jobs?divisions[0]=WhatsApp
+          - listitem [ref=e377]:
+            - link "Visit WhatsApp's brand center" [ref=e378] [cursor=pointer]:
+              - /url: https://www.facebook.com/brand/resources/whatsapp/whatsapp-brand
+              - generic [ref=e379]: Brand Center
+          - listitem [ref=e381]:
+            - link "WhatsApp's privacy features" [ref=e382] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/privacy
+              - generic [ref=e383]: Privacy
+      - generic [ref=e385]:
+        - heading "Use WhatsApp" [level=4] [ref=e388]
+        - list [ref=e389]:
+          - listitem [ref=e390]:
+            - link "Mobile" [ref=e391] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/download/mobile
+          - listitem [ref=e394]:
+            - link "Desktop" [ref=e395] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/download/desktop
+          - listitem [ref=e398]:
+            - link "Tablet" [ref=e399] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/download/tablet
+          - listitem [ref=e402]:
+            - link "Login to WhatsApp Web" [ref=e403] [cursor=pointer]:
+              - /url: https://web.whatsapp.com/
+              - generic [ref=e404]: WhatsApp Web
+      - generic [ref=e406]:
+        - heading "Need help?" [level=4] [ref=e409]
+        - list [ref=e410]:
+          - listitem [ref=e411]:
+            - link "Get WhatsApp support" [ref=e412] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/contact
+              - generic [ref=e413]: Contact Us
+          - listitem [ref=e415]:
+            - link "WhatsApp Help Center homepage" [ref=e416] [cursor=pointer]:
+              - /url: https://faq.whatsapp.com/
+              - generic [ref=e417]: Help Center
+          - listitem [ref=e419]:
+            - link "Download WhatsApp" [ref=e420] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/download
+              - generic [ref=e421]: Apps
+          - listitem [ref=e423]:
+            - link "WhatsApp's latest security advisories" [ref=e424] [cursor=pointer]:
+              - /url: https://www.whatsapp.com/security/advisories
+              - generic [ref=e425]: Security Advisories
+    - generic [ref=e428]:
+      - generic [ref=e430]:
+        - paragraph [ref=e432]: 2026 © WhatsApp LLC
+        - link "WhatsApp legal policies" [ref=e433] [cursor=pointer]:
+          - /url: https://www.whatsapp.com/legal/
+          - generic [ref=e434]: Terms & Privacy Policy
+        - link "Sitemap" [ref=e437] [cursor=pointer]:
+          - /url: https://www.whatsapp.com/sitemap
+      - generic [ref=e439]:
+        - link "Twitter" [ref=e440] [cursor=pointer]:
+          - /url: https://x.com/whatsapp
+        - link "Youtube" [ref=e443] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw
+        - link "Instagram" [ref=e446] [cursor=pointer]:
+          - /url: https://www.instagram.com/whatsapp/?hl=en
+        - link "Facebook" [ref=e449] [cursor=pointer]:
+          - /url: https://www.facebook.com/profile.php?id=100064758844406
+        - link "Threads" [ref=e452] [cursor=pointer]:
+          - /url: https://www.threads.com/@whatsapp
+      - button "English" [ref=e457] [cursor=pointer]
+```

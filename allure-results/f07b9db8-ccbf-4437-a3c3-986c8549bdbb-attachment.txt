@@ -1,0 +1,291 @@
+No of Links are 145
+link index 0:: Home
+https://www.whatsapp.com/
+link index 1:: Calling
+https://www.whatsapp.com/calling
+link index 2:: Messaging
+https://www.whatsapp.com/messaging
+link index 3:: Groups
+https://www.whatsapp.com/groups
+link index 4:: Channels
+https://www.whatsapp.com/channels
+link index 5:: Meta AI
+https://www.whatsapp.com/meta-ai
+link index 6:: Status
+https://www.whatsapp.com/status
+link index 7:: Security
+https://www.whatsapp.com/security
+link index 8:: WhatsApp Plus
+https://www.whatsapp.com/whatsapp-plus
+link index 9:: Privacy
+https://www.whatsapp.com/privacy
+link index 10:: Blog
+https://blog.whatsapp.com/
+link index 11:: Apps
+https://www.whatsapp.com/download
+link index 12:: Help Center
+https://faq.whatsapp.com/
+link index 13:: For Business
+https://whatsappbusiness.com/
+link index 14:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 15:: 
+https://x.com/whatsapp
+link index 16:: 
+https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw
+link index 17:: 
+https://www.instagram.com/whatsapp/?hl=en
+link index 18:: 
+https://www.facebook.com/profile.php?id=100064758844406
+link index 19:: 
+https://www.threads.com/@whatsapp
+link index 20:: Terms & Privacy Policy
+https://www.whatsapp.com/legal/
+link index 21:: 
+https://www.whatsapp.com/
+link index 22:: Features
+#
+link index 23:: 
+https://www.whatsapp.com/calling
+link index 24:: 
+https://www.whatsapp.com/messaging
+link index 25:: 
+https://www.whatsapp.com/groups
+link index 26:: 
+https://www.whatsapp.com/channels
+link index 27:: 
+https://www.whatsapp.com/meta-ai
+link index 28:: 
+https://www.whatsapp.com/status
+link index 29:: 
+https://www.whatsapp.com/security
+link index 30:: 
+https://www.whatsapp.com/whatsapp-plus
+link index 31:: Privacy
+https://www.whatsapp.com/privacy
+link index 32:: Blog
+https://blog.whatsapp.com/
+link index 33:: Apps
+https://www.whatsapp.com/download
+link index 34:: Help Center
+https://faq.whatsapp.com/
+link index 35:: For Business
+https://whatsappbusiness.com/
+link index 36:: Log In
+https://web.whatsapp.com/
+link index 37:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 38:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 39:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 40:: Try it
+https://web.whatsapp.com/
+link index 41:: Learn more
+https://www.whatsapp.com/calling
+link index 42:: Download Windows app
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 43:: Learn more
+https://www.whatsapp.com/privacy
+link index 44:: Learn more
+https://www.whatsapp.com/community
+link index 45:: Learn more
+https://www.whatsapp.com/messaging
+link index 46:: Learn more
+https://whatsappbusiness.com/
+link index 47:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 48:: 
+https://x.com/whatsapp
+link index 49:: 
+https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw
+link index 50:: 
+https://www.instagram.com/whatsapp/?hl=en
+link index 51:: 
+https://www.facebook.com/profile.php?id=100064758844406
+link index 52:: 
+https://www.threads.com/@whatsapp
+link index 53:: 
+https://www.whatsapp.com/
+link index 54:: 
+https://www.whatsapp.com/
+link index 55:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 56:: Features
+https://www.whatsapp.com/calling
+link index 57:: Blog
+https://blog.whatsapp.com/
+link index 58:: Security
+https://www.whatsapp.com/security
+link index 59:: For Business
+https://whatsappbusiness.com/
+link index 60:: About us
+https://www.whatsapp.com/about
+link index 61:: Careers
+https://www.metacareers.com/jobs?divisions[0]=WhatsApp
+link index 62:: Brand Center
+https://www.facebook.com/brand/resources/whatsapp/whatsapp-brand
+link index 63:: Privacy
+https://www.whatsapp.com/privacy
+link index 64:: Mobile
+https://www.whatsapp.com/download/mobile
+link index 65:: Desktop
+https://www.whatsapp.com/download/desktop
+link index 66:: Tablet
+https://www.whatsapp.com/download/tablet
+link index 67:: WhatsApp Web
+https://web.whatsapp.com/
+link index 68:: Contact Us
+https://www.whatsapp.com/contact
+link index 69:: Help Center
+https://faq.whatsapp.com/
+link index 70:: Apps
+https://www.whatsapp.com/download
+link index 71:: Security Advisories
+https://www.whatsapp.com/security/advisories
+link index 72:: Download
+https://get.microsoft.com/installer/download/9NKSQGP7F2NH?cid=website_cta_psi
+link index 73:: 
+https://x.com/whatsapp
+link index 74:: 
+https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw
+link index 75:: 
+https://www.instagram.com/whatsapp/?hl=en
+link index 76:: 
+https://www.facebook.com/profile.php?id=100064758844406
+link index 77:: 
+https://www.threads.com/@whatsapp
+link index 78:: Terms & Privacy Policy
+https://www.whatsapp.com/legal/
+link index 79:: Sitemap
+https://www.whatsapp.com/sitemap
+link index 80:: 
+https://x.com/whatsapp
+link index 81:: 
+https://www.youtube.com/channel/UCAuerig2N-RZWJT8x75V9yw
+link index 82:: 
+https://www.instagram.com/whatsapp/?hl=en
+link index 83:: 
+https://www.facebook.com/profile.php?id=100064758844406
+link index 84:: 
+https://www.threads.com/@whatsapp
+link index 85:: 
+https://www.whatsapp.com/?lang=af
+link index 86:: 
+https://www.whatsapp.com/?lang=az
+link index 87:: 
+https://www.whatsapp.com/?lang=id
+link index 88:: 
+https://www.whatsapp.com/?lang=ca
+link index 89:: 
+https://www.whatsapp.com/?lang=cs
+link index 90:: 
+https://www.whatsapp.com/?lang=da
+link index 91:: 
+https://www.whatsapp.com/?lang=de
+link index 92:: 
+https://www.whatsapp.com/?lang=et
+link index 93:: 
+https://www.whatsapp.com/?lang=en
+link index 94:: 
+https://www.whatsapp.com/?lang=es
+link index 95:: 
+https://www.whatsapp.com/?lang=tl
+link index 96:: 
+https://www.whatsapp.com/?lang=fr
+link index 97:: 
+https://www.whatsapp.com/?lang=ga
+link index 98:: 
+https://www.whatsapp.com/?lang=hr
+link index 99:: 
+https://www.whatsapp.com/?lang=it
+link index 100:: 
+https://www.whatsapp.com/?lang=sw
+link index 101:: 
+https://www.whatsapp.com/?lang=lv
+link index 102:: 
+https://www.whatsapp.com/?lang=lt
+link index 103:: 
+https://www.whatsapp.com/?lang=hu
+link index 104:: 
+https://www.whatsapp.com/?lang=ms
+link index 105:: 
+https://www.whatsapp.com/?lang=nl
+link index 106:: 
+https://www.whatsapp.com/?lang=nb
+link index 107:: 
+https://www.whatsapp.com/?lang=uz
+link index 108:: 
+https://www.whatsapp.com/?lang=pl
+link index 109:: 
+https://www.whatsapp.com/?lang=pt
+link index 110:: 
+https://www.whatsapp.com/?lang=pt-pt
+link index 111:: 
+https://www.whatsapp.com/?lang=ro
+link index 112:: 
+https://www.whatsapp.com/?lang=sq
+link index 113:: 
+https://www.whatsapp.com/?lang=sk
+link index 114:: 
+https://www.whatsapp.com/?lang=sl
+link index 115:: 
+https://www.whatsapp.com/?lang=fi
+link index 116:: 
+https://www.whatsapp.com/?lang=sv
+link index 117:: 
+https://www.whatsapp.com/?lang=vi
+link index 118:: 
+https://www.whatsapp.com/?lang=tr
+link index 119:: 
+https://www.whatsapp.com/?lang=el
+link index 120:: 
+https://www.whatsapp.com/?lang=bg
+link index 121:: 
+https://www.whatsapp.com/?lang=kk
+link index 122:: 
+https://www.whatsapp.com/?lang=mk
+link index 123:: 
+https://www.whatsapp.com/?lang=ru
+link index 124:: 
+https://www.whatsapp.com/?lang=sr
+link index 125:: 
+https://www.whatsapp.com/?lang=uk
+link index 126:: 
+https://www.whatsapp.com/?lang=he
+link index 127:: 
+https://www.whatsapp.com/?lang=ur
+link index 128:: 
+https://www.whatsapp.com/?lang=ar
+link index 129:: 
+https://www.whatsapp.com/?lang=fa
+link index 130:: 
+https://www.whatsapp.com/?lang=mr
+link index 131:: 
+https://www.whatsapp.com/?lang=hi
+link index 132:: 
+https://www.whatsapp.com/?lang=bn
+link index 133:: 
+https://www.whatsapp.com/?lang=pa
+link index 134:: 
+https://www.whatsapp.com/?lang=gu
+link index 135:: 
+https://www.whatsapp.com/?lang=ta
+link index 136:: 
+https://www.whatsapp.com/?lang=te
+link index 137:: 
+https://www.whatsapp.com/?lang=kn
+link index 138:: 
+https://www.whatsapp.com/?lang=ml
+link index 139:: 
+https://www.whatsapp.com/?lang=th
+link index 140:: 
+https://www.whatsapp.com/?lang=ko
+link index 141:: 
+https://www.whatsapp.com/?lang=ja
+link index 142:: 
+https://www.whatsapp.com/?lang=zh
+link index 143:: 
+https://www.whatsapp.com/?lang=zh-tw
+link index 144:: 
+https://www.whatsapp.com/?lang=zh-hk

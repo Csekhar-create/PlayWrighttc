@@ -1,0 +1,27 @@
+{
+  "name": "playwright-july",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "All-Test": "npx playwright test",
+    "Calender-Test": "npx playwright test tests/Calendra.spec.ts",
+    "test:allure": "npx allure generate allure-results --clean -o allure-report && npx allure open allure-report",
+    "Html-reports": "npx playwright show-report",
+    "Monocart-report": "monocart show monocart-report/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.1.2",
+    "allure-commandline": "^2.46.1",
+    "allure-playwright": "^3.12.2",
+    "monocart-reporter": "^2.13.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9"
+  }
+}
